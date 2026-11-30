@@ -173,6 +173,12 @@ h3{font-size:20px}
 table{width:100%;border-collapse:collapse;font-size:16px;background:#fff}
 th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line);line-height:1.7}
 th{width:28%;font-weight:700;color:var(--ink);background:#fafcfc}
+/* 写真 */
+figure{margin:0}figcaption{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.6}
+.phead{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:end}
+.phead img{width:100%;border-radius:16px;display:block;aspect-ratio:4/3;object-fit:cover}
+.mepics{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start;margin-top:14px;max-width:640px}
+.mepics img{width:100%;border-radius:14px;display:block}
 /* 担当者 */
 .me{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
 .me>img{width:100%;border-radius:22px;display:block}
@@ -257,6 +263,8 @@ details.q,.faq details{background:#fff;border-radius:14px;margin-bottom:10px;bor
  tr{display:block;border-bottom:1px solid var(--line);padding-bottom:10px}
  .ft .cols{grid-template-columns:1fr 1fr}
  .sheet{padding:24px 18px}.sheet .row{grid-template-columns:1fr}
+ .phead{grid-template-columns:1fr;gap:16px}.phead figure{max-width:320px}
+ .mepics{grid-template-columns:1fr 1.4fr;gap:12px}
  .stick{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:10px;align-items:center;transform:translateY(110%);transition:transform .25s}
  .stick.on{transform:none}
  .stick .btn{flex:1;padding:13px 10px;font-size:15px}
@@ -317,8 +325,9 @@ f'''<div class="flow"><div class="paper"><span class="ph">社員のみなさん�
 </ol></div>''', cls, "flow")
 
 def block_promises(cls=""):
-    return sec(head2("安心の約束", "社員が話したことは、<br><span class=\"mk\">会社に伝えません</span>",
-                     "社員が安心して話せることが、このしくみの土台です。4つの約束を、会社との契約書にも書きます。") +
+    return sec('<div class="phead"><div>' + head2("安心の約束", "社員が話したことは、<br><span class=\"mk\">会社に伝えません</span>",
+                     "社員が安心して話せることが、このしくみの土台です。4つの約束を、会社との契約書にも書きます。")
+               + '</div><figure><img src="memo.jpg" alt="手書きでメモをとる手元" width="320" height="240"><figcaption>記録は、担当者の手書きのメモだけ</figcaption></figure></div>' +
 f'''<div class="promises">
 <div class="card promise"><div class="ico">{I("lock",28)}</div><p class="n">約束 1</p><h3>話の内容は伝えない</h3><p>誰が何を話したかは、会社に伝えません。会社への報告は、月の件数だけです。</p></div>
 <div class="card promise"><div class="ico">{I("microphone-off",28)}</div><p class="n">約束 2</p><h3>録音・録画をしない</h3><p>残すのは担当者の手書きのメモだけです。ほかの人は見られません。</p></div>
@@ -388,13 +397,14 @@ CAREER = [("building-community", "<b>ハローワークで4年間、職業相談
 
 def block_me(cls="", full=True):
     car = "".join(f'<li>{I(i,20)}<span>{t}</span></li>' for i, t in CAREER)
-    extra = (f'<div class="minivid">{vid("aisatsu.mp4", "竹村正太のごあいさつ")}</div><p class="small" style="margin-top:8px">ごあいさつの動画（43秒・字幕あり）</p>'
+    extra = (f'<div class="mepics"><figure><img src="hanasu.jpg" alt="オンラインで話を聴いている竹村正太" width="234" height="318"><figcaption>オンラインで話を聴いているときの様子</figcaption></figure>'
+             f'<figure class="v">{vid("aisatsu.mp4", "竹村正太のごあいさつ")}<figcaption>ごあいさつの動画（43秒・字幕あり）</figcaption></figure></div>'
              f'<p style="margin-top:14px"><a class="textlink" href="unei.html">運営者情報を見る →</a></p>') if full else \
             '<p><a class="textlink" href="index.html#me">担当者のくわしい紹介を見る →</a></p>'
     return sec(f'''<div class="me"><img src="takemura.jpg" alt="担当の竹村正太の写真" width="300" height="330">
 <div><p class="eyebrow">担当者</p><h3 class="nm">竹村 正太<span class="kana">たけむら しょうた</span></h3><p class="role2">国家資格キャリアコンサルタント</p>
 <p>相談する人の話を、<b>否定せずに最後まで聴く</b>ことを大切にしています。個人で活動しているので、ご相談はすべて私が直接お受けします。御社の担当は毎回同じ私です（ほかの会社も担当しています）。</p>
-<ul class="career">{car}</ul>{extra}</div></div>''', cls, "me")
+<ul class="career">{car}</ul><p class="small">{I("certificate",16)} キャリアコンサルタントの登録証は、30分の説明のときに画面でお見せします。</p>{extra}</div></div>''', cls, "me")
 
 def _faqs():
     src = open("/home/claude/sitebuild/build.py", encoding="utf-8").read()
@@ -434,7 +444,7 @@ def block_roles(cur="", cls="alt"):
 
 def block_trust():
     return f'''<div class="trust"><div class="wrap"><ul>
-<li>{I("certificate",30)}<span><b>国家資格</b>キャリアコンサルタント</span></li>
+<li>{I("certificate",30)}<span><b>国家資格</b>キャリアコンサルタント登録済み</span></li>
 <li>{I("briefcase",30)}<span><b>職業相談 年2,000件以上</b>ハローワークで4年間</span></li>
 <li>{I("user-check",30)}<span><b>毎回同じ担当者</b>個人で、すべて直接お受けします</span></li>
 <li>{I("receipt",30)}<span><b>料金をすべて公開</b>月額15,000円から</span></li>
@@ -447,7 +457,7 @@ f'''<div class="diagram">
 <div class="side"><p class="who">{I("users",18)}社員の方には</p><h3>社外で、安心して話せる場所</h3>
 <p>社内の人には言いにくいことを、会社の外の相手に話せます。予約は会社を通さず、オンラインで30分です。</p>
 <ul><li>{I("check",16)}<span>仕事の進め方や、職場の人間関係の悩み</span></li><li>{I("check",16)}<span>異動・昇進・転職など、これからのキャリア</span></li><li>{I("check",16)}<span>困りごとがなくても、目標づくりやコーチングに</span></li></ul></div>
-<div class="hub"><img src="takemura.jpg" alt=""><div><b>担当 竹村</b><small>毎回同じ担当者が<br>両方の話を聴きます</small></div></div>
+<div class="hub"><img src="hub.jpg" alt="担当の竹村正太の写真"><div><b>担当 竹村</b><small>毎回同じ担当者が<br>両方の話を聴きます</small></div></div>
 <div class="side"><p class="who">{I("briefcase",18)}人事・管理職の方には</p><h3>相談を受ける側を、支える場所</h3>
 <p>社員や部下の相談を受けて迷ったとき、考えを整理する相手になります。チャットでいつでも相談でき、月2回・各30分の面談も基本料に含みます。</p>
 <ul><li>{I("check",16)}<span>部下への伝え方や、面談の準備</span></li><li>{I("check",16)}<span>研修や社内の取り組みの壁打ち</span></li><li>{I("check",16)}<span>ご自身のキャリアや、仕事の悩み</span></li></ul></div>
