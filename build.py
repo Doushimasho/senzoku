@@ -74,7 +74,7 @@ PAGES = [
       h1="社員の相談先と、あなた自身の相談相手を同時に。",
       lead="社員が辞めると決めてから、初めて本音を知る。そうなる前に、社外で話せる相手を用意できます。月2回の30分は、あなた自身の壁打ちに使えます。",
       points=[("費用は使った分だけ", "相談は1回30分5,000円。月の上限件数を決められます。"),
-              ("小さく始められる", "初期費用はありません。最初の3か月はいつでも解約できます。"),
+              ("小さく始められる", "初期費用はありません。解約料はなく、1か月前のご連絡でいつでも解約できます。"),
               ("利害のない聞き手", "社内の誰にも言いにくいことを、月に2回まで、社外の相手に話せます。")],
       cta=[("まずは話を聞いてみる（30分・無料）", "setsumei")]),
  dict(file="jinji.html", nav="人事・総務の方へ", name="人事のとなりの相談窓口", c=("#7ccf9b", "#8ec9e8"),
@@ -265,7 +265,7 @@ SHARED = f"""
 <tr><th>窓口担当の方の相談</th><td>チャットでの相談はいつでも（平日は原則、翌営業日までに返信）。面談は月2回（各30分）まで基本料に含みます。それを超える分は、社員と同じ1回30分5,000円です</td></tr>
 <tr><th>研修や制度への組み込み</th><td>1回30分5,000円。対象者と回数を先に決めて予約枠を確保します</td></tr>
 <tr><th>利用の上限</th><td>1人あたり月2回まで。会社ごとに月の上限件数を決められます</td></tr>
-<tr><th>契約</th><td>12か月の自動更新。最初の3か月はいつでも解約できます</td></tr><tr><th>いまの価格</th><td>月額15,000円は、先着3社までの価格です。この価格でご契約いただいた会社は、継続しているあいだ、更新後も据え置きます</td></tr><tr><th>ご紹介の特典</th><td>ご紹介で新しい契約が決まると、紹介した会社とされた会社の両方の基本料を1か月分無料にします。年払いの会社には、代わりに相談3回分を無料にします</td></tr></table></div>
+<tr><th>契約</th><td>12か月の自動更新。解約料はなく、1か月前までのご連絡でいつでも解約できます</td></tr><tr><th>ご紹介の特典</th><td>ご紹介で新しい契約が決まると、紹介した会社とされた会社の両方の基本料を1か月分無料にします。年払いの会社には、代わりに相談3回分を無料にします</td></tr></table></div>
 <h3 style="margin-top:26px">申込みから利用開始まで</h3>
 <ol class="steps"><li><span>30分のオンライン説明。御社の状況を伺います。</span></li><li><span>申込フォームと電子契約。</span></li>
 <li><span>案内ページのURLか、印刷した案内チラシを社員の方に配ります。説明会は不要です。</span></li><li><span>社員の方が直接予約し、相談が始まります。</span></li></ol></div></section>
@@ -282,11 +282,11 @@ SHARED = f"""
 <details><summary>どんな相談でも受けますか。</summary><p>仕事、職場の人間関係、これからのキャリア、働き方と生活の両立、目標づくりなどを扱います。診断や治療が必要な心身の不調、法律や労務の手続きは扱わず、適切な相談先をご案内します。</p></details>
 <details><summary>個人で運営していて、守秘は大丈夫ですか。</summary><p>相談の内容を知っているのは担当者一人だけです。録音や録画はせず、手書きのメモはほかの人が見られない形で保管します。守秘の取り決めは、契約書にも明記します。</p></details>
 <details><summary>相談にAIを使いますか。</summary><p>相談そのものは、担当者が直接お聴きします。会社に届ける文面を整えるときに、AIを補助として使うことがあります。その場合はご本人に先にお伝えし、お名前など個人が分かる情報は入力しません。</p></details>
-<details><summary>費用に見合う効果はありますか。</summary><p>効果は会社ごとに異なるため、数字でお約束はしていません。その代わり、最初の3か月はいつでも解約できるようにしています。月2回の担当者相談の中で、利用の様子と届いた声を一緒に確かめながら、続けるかどうかを判断していただけます。</p></details>
+<details><summary>費用に見合う効果はありますか。</summary><p>効果は会社ごとに異なるため、数字でお約束はしていません。その代わり、解約料はなく、いつでも解約できるようにしています。月2回の担当者相談の中で、利用の様子と届いた声を一緒に確かめながら、続けるかどうかを判断していただけます。</p></details>
 <details><summary>担当が不在のときはどうなりますか。</summary><p>病気や事故などで1か月を通じて実施できなかった場合、その月の基本料はいただきません。2か月以上続けて実施できない場合は、会社はいつでも解約できます。</p></details>
 <details><summary>産業医や既存の相談窓口と重なりませんか。</summary><p>こちらは仕事とキャリアの相談、前向きなコーチングを扱います。不調が疑われる場合は、産業医や医療機関につなぎます。</p></details>
 </div></div></section>
-<section><div class="wrap"><h2>担当者</h2><div class="prof"><img src="takemura.jpg" alt="{NAME}の写真" width="260" height="290"><div><p class="pn">{NAME}<span>たけむら しょうた</span></p><p>国家資格キャリアコンサルタント。ビジネスコーチングとスポーツのコーチングを、いまも仕事として続けています。</p><ul class="career"><li>ハローワークで4年間、職業相談を担当。年2,000件以上の相談を受けてきました。</li><li>ビジネスコーチング。大人の学び直しや、個人で事業をする方の相談、目標づくりとモチベーションの支援。</li><li>小学生を中心としたバスケットボールの指導に10年以上。一人ひとりの特性とやる気に合わせた指導。</li><li>オンラインのフリースクールで、不登校の子どもと家族の相談、運営の相談。</li><li>JICAボランティアとして、大学卒業後に南アフリカで2年間活動。現地の農業省で農村の発展に取り組みました。</li></ul><p>相談する方の話を聴くことと、相談を受ける方を支えることの両方を仕事にしています。御社の専属として、毎回同じ担当者がお話を伺います（ほかの会社も担当しています）。</p><figure class="yosu"><img src="sodan-yosu.jpg" alt="オンライン相談のときの竹村正太" width="180" height="209"><figcaption>オンライン相談のときの様子</figcaption></figure><p><a href="unei.html">運営者情報を見る</a></p></div></div></div></section>
+<section><div class="wrap"><h2>担当者</h2><div class="prof"><img src="takemura.jpg" alt="{NAME}の写真" width="260" height="290"><div><p class="pn">{NAME}<span>たけむら しょうた</span></p><p>国家資格キャリアコンサルタント。ビジネスコーチングとスポーツのコーチングを、いまも仕事として続けています。</p><ul class="career"><li>ハローワークで4年間、職業相談を担当。年1,000件以上の相談を受けてきました。</li><li>ビジネスコーチング。大人の学び直しや、個人で事業をする方の相談、目標づくりとモチベーションの支援。</li><li>小学生を中心としたバスケットボールの指導に10年以上。一人ひとりの特性とやる気に合わせた指導。</li><li>オンラインのフリースクールで、不登校の子どもと家族の相談、運営の相談。</li><li>JICAボランティアとして、大学卒業後に南アフリカで2年間活動。現地の農業省で農村の発展に取り組みました。</li></ul><p>相談する方の話を聴くことと、相談を受ける方を支えることの両方を仕事にしています。御社の専属として、毎回同じ担当者がお話を伺います（ほかの会社も担当しています）。</p><figure class="yosu"><img src="sodan-yosu.jpg" alt="オンライン相談のときの竹村正太" width="180" height="209"><figcaption>オンライン相談のときの様子</figcaption></figure><p><a href="unei.html">運営者情報を見る</a></p></div></div></div></section>
 @@JUNBI@@
 """
 
@@ -346,7 +346,7 @@ def page(p):
     others = "".join(f'<a href="{q["file"]}">{q["nav"]}</a>' for q in PAGES if q["file"] != p["file"])
     return (head(p["name"], p["desc"]) + bar(p["file"]) +
             f'<header class="hero"><div class="wrap"><div><p class="tag">{p["name"]}</p><h1>{p["h1"]}</h1><p class="lead">{p["lead"]}</p>'
-            f'<div class="price"><span>月額基本料 <b>15,000円</b></span><span>相談1回30分 <b>5,000円</b></span><span>最初の3か月は解約自由</span></div>'
+            f'<div class="price"><span>月額基本料 <b>15,000円</b></span><span>相談1回30分 <b>5,000円</b></span><span>解約料なし</span></div>'
             f'<div class="cta">{cta}</div></div><div>{hero_svg(*p["c"])}</div></div></header>'
             + welcome() + worry(p) + f'<section><div class="wrap"><div class="grid">{pts}</div></div></section>' + SHARED.replace('@@COMIC@@', comic(p)) +
             f'<section><div class="wrap"><h2>ほかの立場の方へ</h2><div class="others" style="margin-top:18px">{others}</div></div></section>' + nayami_links() + FOOT)
@@ -383,7 +383,7 @@ TEIAN = (head("社外キャリア相談制度 導入のご提案", "上司や経
  '<div class="sheet"><p class="co"><span class="co-name"></span> 御中</p><h1>社外キャリア相談制度 導入のご提案</h1>'
  '<p><b>提案の要点：</b>月額15,000円で、社員が社外の国家資格キャリアコンサルタントに相談できる制度を導入します。</p>'
  '<h3>なぜ必要か</h3><ul style="margin:6px 0 14px;padding-left:1.2em"><li>辞めると決める前に、社員が本音を話せる相手が社内にいない。</li><li>管理職が部下の相談を一人で抱えている。</li><li>求人で「人を大切にする会社」だと具体的に示せる材料が少ない。</li></ul>'
- '<h3>費用</h3><div class="tb"><table><tr><th>月額基本料</th><td>15,000円（年額18万円）。窓口担当者のチャット相談（随時）と面談 月2回（各30分）を含む</td></tr><tr><th>個別相談</th><td>1回30分5,000円。使った分だけ。月の上限件数を決められる</td></tr><tr><th>先着価格</th><td>月額15,000円は先着3社までの価格。契約を続けるあいだは更新後も据え置き</td></tr><tr><th>初期費用・解約</th><td>初期費用なし。最初の3か月はいつでも解約できる</td></tr></table></div>'
+ '<h3>費用</h3><div class="tb"><table><tr><th>月額基本料</th><td>15,000円（年額18万円）。窓口担当者のチャット相談（随時）と面談 月2回（各30分）を含む</td></tr><tr><th>個別相談</th><td>1回30分5,000円。使った分だけ。月の上限件数を決められる</td></tr><tr><th>初期費用・解約</th><td>初期費用なし。解約料なし（1か月前の連絡でいつでも解約できる）</td></tr></table></div>'
  '<h3 style="margin-top:16px">社内の手間</h3><ul style="margin:6px 0 14px;padding-left:1.2em"><li>導入時は、案内ページのURLか印刷した案内チラシを社員に配るだけ。説明会は不要。</li><li>予約は社員が直接行う。窓口担当者の作業は月2回の相談（各30分）のみ。</li></ul>'
  '<h3>心配への答え</h3><ul style="margin:6px 0 14px;padding-left:1.2em"><li>相談内容は会社に伝わらない。会社に届くのは件数と、本人が望んだ声だけ。</li><li>不調が疑われる場合は、産業医や医療機関につなぐ。</li><li>使い方は会社で決められる（入社後フォロー面談、前向きなコーチング、管理職の面談準備など）。</li></ul>'
  f'<p class="small">金額は税別。担当：{NAME}（国家資格キャリアコンサルタント）</p></div>' + TOOLJS + FOOT)
@@ -481,7 +481,7 @@ def nayami_page(n):
             f'<div class="cta"><a class="btn" href="{n["to"]}">{n["tolabel"]}の案内を見る</a><a class="btn sub" href="shindan.html">3分診断を試す</a></div></div>'
             f'<div>{hero_svg("#8ec9e8", "#ffc56b")}</div></div></header>'
             f'<section><div class="wrap"><div class="grid">{secs}</div></div></section>'
-            '<section class="band"><div class="wrap"><h2>料金</h2><p class="sub">月額基本料15,000円、相談1回30分5,000円（税別）。最初の3か月はいつでも解約できます。</p>'
+            '<section class="band"><div class="wrap"><h2>料金</h2><p class="sub">月額基本料15,000円、相談1回30分5,000円（税別）。解約料はなく、1か月前のご連絡でいつでも解約できます。</p>'
             '<div class="cta"><a class="btn" href="index.html">サービスの全体を見る</a><a class="btn sub" href="mitsumori.html">費用を試算する</a></div></div></section>'
             + nayami_links() + FOOT)
 
@@ -523,7 +523,7 @@ MITSUMORI = (head("費用の試算と提案ページ", "会社名、従業員数
  '<h3 style="margin-top:18px">導入の流れ</h3><ol class="steps"><li><span>30分のオンライン説明。</span></li><li><span>申込フォームと電子契約。</span></li>'
  '<li><span>案内チラシを社員の方に配る。説明会は不要です。</span></li><li><span>社員の方が直接予約し、相談が始まる。</span></li></ol>'
  '<h3 style="margin-top:18px">お約束</h3><ul style="margin:6px 0 0;padding-left:1.2em"><li>相談内容は会社に伝えません。会社に届くのは件数と、本人が望んだ声だけです。</li>'
- '<li>月額15,000円は先着3社までの価格です。継続しているあいだは、更新後も据え置きます。</li><li>最初の3か月は、いつでも解約できます。</li><li>不調が疑われる場合は、産業医や医療機関につなぎます。</li></ul>'
+ '<li>解約料なし。1か月前のご連絡で、いつでも解約できます。</li><li>不調が疑われる場合は、産業医や医療機関につなぎます。</li></ul>'
  f'<p class="small" style="margin-top:16px">担当：{NAME}（国家資格キャリアコンサルタント）</p></div>'
  '<script>(function(){var q=new URLSearchParams(location.search),c=document.getElementById("m-co"),n=document.getElementById("m-n"),h=document.getElementById("m-h");'
  'if(q.get("c"))c.value=q.get("c");if(q.get("n"))n.value=q.get("n");if(q.get("h"))h.value=q.get("h");'
@@ -568,8 +568,8 @@ SHAROUSHI = (head("社会保険労務士の先生へ｜顧問先の社員面談�
  '<div class="card"><h3>手間は増えません</h3><p>契約と運営は、顧問先とこちらで直接行います。先生に事務の負担はかかりません。</p></div></div>'
  '<p class="small" style="margin-top:14px">ご紹介への謝礼のやりとりは行いません。ご紹介いただいた顧問先には、基本料1か月分を無料にします。</p></div></section>'
  '<section class="band"><div class="wrap"><h2>料金（顧問先のご負担）</h2><div class="tb"><table>'
- '<tr><th>月額基本料</th><td>15,000円（先着3社の価格。窓口担当の方の相談 月2回を含む）</td></tr><tr><th>個別相談</th><td>1回30分 5,000円。使った分だけ</td></tr>'
- '<tr><th>契約</th><td>12か月の自動更新。最初の3か月はいつでも解約できます</td></tr></table></div>'
+ '<tr><th>月額基本料</th><td>15,000円（窓口担当の方の相談 月2回を含む）</td></tr><tr><th>個別相談</th><td>1回30分 5,000円。使った分だけ</td></tr>'
+ '<tr><th>契約</th><td>12か月の自動更新。解約料はなく、1か月前までのご連絡でいつでも解約できます</td></tr></table></div>'
  '<div class="cta"><a class="btn" href="index.html">サービスの全体を見る</a>'
  f'<a class="btn sub" href="{FORM_SHIRYO}">15分、話を聞いてみる</a></div></div></section>' + FOOT)
 
@@ -664,7 +664,7 @@ MIHON_ITEMS = [
 【今の課題】この1年で、入社3年以内の社員が4人辞めた。辞める前に相談できる場がなかった。
 【提案】月15,000円＋相談1回5,000円の社外窓口。担当者（総務）の相談も含む。
 【手間】案内チラシを配るだけ。説明会は不要。
-【心配への答え】最初の3か月はいつでもやめられる。3か月後に、社員アンケートで続けるか判断する。
+【心配への答え】解約料なしで、いつでもやめられる。3か月後に、社員アンケートで続けるか判断する。
 【お願いしたい判断】12月からの試験導入の可否。
 
 ※数字は架空です。実際は御社の事実だけで作ります。"""),
@@ -712,7 +712,7 @@ def more_pages():
 def page(p):
     if p["file"] == "index.html":
         return design.top_page(head("社外の専属キャリアコンサルタント｜社員の相談窓口を、月15,000円から｜竹村正太",
-            "国家資格キャリアコンサルタントが御社の専属になり、社員の相談と、相談を受ける人事・管理職の相談の両方を受けます。AIを使った資料づくりも一緒に。月額15,000円、相談1回30分5,000円。最初の3か月は解約自由。"), FORM_SHIRYO)
+            "国家資格キャリアコンサルタントが御社の専属になり、社員の相談と、相談を受ける人事・管理職の相談の両方を受けます。AIを使った資料づくりも一緒に。月額15,000円、相談1回30分5,000円。解約料なし。"), FORM_SHIRYO)
     a = design.AUD[p["file"]]
     return design.aud_page(p["file"], head(a["title"], a["desc"]), FORMS)
 def nayami_page(n):
@@ -722,6 +722,8 @@ os.makedirs(OUT, exist_ok=True)
 files = {p["file"]: page(p) for p in PAGES}
 files.update({"annai.html": ANNAI, "teian.html": TEIAN, "style.css": CSS})
 files.update(more_pages())
+_a = design.AUD["chiisana-kaisha.html"]
+files["chiisana-kaisha.html"] = design.aud_page("chiisana-kaisha.html", head(_a["title"], _a["desc"]), FORMS)
 _pages = sorted(k for k in files if k.endswith(".html"))
 files["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<url><loc>{SITE}{'' if k == 'index.html' else k}</loc></url>\n" for k in _pages) + "</urlset>\n")

@@ -283,7 +283,7 @@ def header(cur, form):
 
 def footer(form, stick_label="まずは話を聞いてみる", stick_note="オンライン<br>30分・無料"):
     return (f'''<footer class="ft"><div class="wrap"><div class="cols">
- <div><h4>立場から探す</h4><a href="keieisha.html">経営者の方へ</a><a href="jinji.html">人事・総務の方へ</a><a href="saiyo.html">採用担当の方へ</a><a href="kanrishoku.html">管理職の方へ</a><a href="hataraku.html">会社で働く方へ</a><a href="sharoushi.html">社会保険労務士の方へ</a></div>
+ <div><h4>立場から探す</h4><a href="keieisha.html">経営者の方へ</a><a href="chiisana-kaisha.html">小さな会社・立ち上げ期の方へ</a><a href="jinji.html">人事・総務の方へ</a><a href="saiyo.html">採用担当の方へ</a><a href="kanrishoku.html">管理職の方へ</a><a href="hataraku.html">会社で働く方へ</a><a href="sharoushi.html">社会保険労務士の方へ</a></div>
  <div><h4>お悩みから探す</h4><a href="wakate-rishoku.html">若手が本音を言わずに辞める</a><a href="kanrishoku-hihei.html">管理職が疲れている</a><a href="keieisha-sodan.html">経営者に相談相手がいない</a><a href="sodan-kawaranai.html">相談しても変わらない</a><a href="stress-check-junbi.html">ストレスチェックの準備</a><a href="coaching-kaisha-futan.html">コーチングを会社負担で</a></div>
  <div><h4>業種から探す</h4><a href="kaigo-fukushi.html">介護・福祉</a><a href="inshoku-shukuhaku.html">飲食・宿泊</a><a href="it-remote.html">IT・リモートワーク中心</a><a href="shien-kikan.html">支援機関・教育</a></div>
  <div><h4>道具と資料</h4><a href="mihon.html">AIで作った見本</a><a href="annai.html">社員向けの案内チラシ</a><a href="teian.html">上司に見せる1枚</a><a href="mitsumori.html">費用の試算</a><a href="shindan.html">3分診断</a><a href="unei.html">運営者情報・個人情報</a></div>
@@ -372,7 +372,7 @@ f'''<div class="price">
 <ul><li>窓口担当の方（人事・総務など、導入時に決めた方）の相談。チャットはいつでも、面談は月2回・各30分</li><li>社員向けの案内チラシ・案内文・予約ページ</li><li>社員の声を会社に届ける仕組みと、月の件数の報告</li></ul></div>
 <div class="pbox"><p class="k">社員の相談　1回30分</p><p class="v">5,000<small>円</small></p>
 <ul><li>使った分だけ。社員一人あたり月2回まで</li><li>会社ごとに、月の上限の件数を決められます</li><li>オンライン（Zoomなど）で行います</li></ul></div></div>
-<div class="terms"><span>{I("calendar-check",18)}最初の3か月は、いつでも解約できます</span><span>{I("file-certificate",18)}守秘の取り決めを契約書に明記</span><span>{I("tag",18)}先着3社は、この価格を継続中ずっと据え置き</span></div>
+<div class="terms"><span>{I("calendar-check",18)}解約料なし。1か月前のご連絡で、いつでも解約できます</span><span>{I("file-certificate",18)}守秘の取り決めを契約書に明記</span></div>
 {detail}
 <div class="ctarow" style="margin-top:28px"><a class="btn" href="{form}">{CTA_TXT}</a><a class="textlink" href="mitsumori.html">{I("calculator",18)}御社の場合の費用を試算する</a></div>{calm()}''', cls, "price")
 
@@ -383,13 +383,13 @@ PRICE_DETAIL = '''<details class="more-box"><summary>料金と契約の詳細を
 <tr><th>窓口担当の方の相談</th><td>チャットはいつでも（平日は原則、翌営業日までに返信）。面談は月2回（各30分）まで基本料に含みます。超えた分は1回30分5,000円です</td></tr>
 <tr><th>研修や制度への組み込み</th><td>1回30分5,000円。対象者と回数を先に決めて、予約枠をまとめて確保します</td></tr>
 <tr><th>利用の上限</th><td>社員一人あたり月2回まで。会社ごとに、月の上限の件数を決められます</td></tr>
-<tr><th>契約</th><td>12か月の自動更新。最初の3か月はいつでも解約できます</td></tr>
-<tr><th>いまの価格</th><td>月額15,000円は、先着3社までの価格です。この価格で契約した会社は、継続しているあいだ、更新後も据え置きます</td></tr>
+<tr><th>契約</th><td>12か月の自動更新。解約料はなく、1か月前までのご連絡でいつでも解約できます</td></tr>
+
 <tr><th>紹介の特典</th><td>紹介で新しい契約が決まると、紹介した会社と紹介された会社の両方の基本料を1か月分無料にします。年払いの会社には、代わりに相談3回分を無料にします</td></tr>
 <tr><th>担当者が不在のとき</th><td>病気や事故などで1か月を通じて実施できなかった場合、その月の基本料はいただきません。2か月以上続けて実施できない場合、会社はいつでも解約できます</td></tr>
 </table></div></div></details>'''
 
-CAREER = [("building-community", "<b>ハローワークで4年間、職業相談を担当</b>。年2,000件以上の相談を受けてきました。"),
+CAREER = [("building-community", "<b>ハローワークで4年間、職業相談を担当</b>。年1,000件以上の相談を受けてきました。"),
           ("target-arrow", "<b>ビジネスコーチング</b>。大人の学び直し、個人で事業をする方の相談、目標づくりとやる気の立て直しを支えています。"),
           ("ball-basketball", "<b>バスケットボールの指導 10年以上</b>。小学生を中心に、一人ひとりの特性とやる気に合わせて指導しています。"),
           ("school", "<b>オンラインのフリースクール</b>で、不登校の子どもと家族の相談、運営の相談を受けています。"),
@@ -444,8 +444,8 @@ def block_roles(cur="", cls="alt"):
 
 def block_trust():
     return f'''<div class="trust"><div class="wrap"><ul>
-<li>{I("certificate",30)}<span><b>国家資格</b>キャリアコンサルタント登録済み</span></li>
-<li>{I("briefcase",30)}<span><b>職業相談 年2,000件以上</b>ハローワークで4年間</span></li>
+<li>{I("certificate",30)}<span><b>国家資格</b>キャリアコンサルタント</span></li>
+<li>{I("briefcase",30)}<span><b>職業相談 年1,000件以上</b>ハローワークで4年間</span></li>
 <li>{I("user-check",30)}<span><b>毎回同じ担当者</b>個人で、すべて直接お受けします</span></li>
 <li>{I("receipt",30)}<span><b>料金をすべて公開</b>月額15,000円から</span></li>
 </ul></div></div>'''
@@ -480,7 +480,7 @@ def top_page(head_html, form):
 <li><span class="ico">{I("user-check",22)}</span>職業相談の経験を持つ担当者が、毎回直接お話を伺います</li>
 </ul>
 <div class="ctarow"><a class="btn" href="{form}">{CTA_TXT}</a><a class="btn ghost" href="#video">{I("player-play",18)}1分の動画で見る</a></div>
-<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜最初の3か月はいつでも解約できます</p>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし。いつでも解約できます</p>
 </div>
 <div class="person"><img src="takemura.jpg" alt="担当の竹村正太の写真" width="420" height="462">
 <div class="bubble">はじめまして、竹村です。<br>どうぞよろしくお願いします！</div>
@@ -509,7 +509,7 @@ AUD = {
    can=("経営者の方に<span class=\"mk\">できること</span>", [
      ("mail-forward", "社員の声を、名前を出さずに受け取れる", "社員が会社に伝えたいことだけを、担当者が文面に整えて届けます。誰の声かは伝わらないので、社員も本音を出しやすくなります。"),
      ("messages", "経営者ご自身の壁打ち相手に", "幹部にも家族にも言いにくいことを、社外の相手に話せます。経営者ご自身が窓口担当になれば、チャットでいつでも相談でき、月2回の面談も基本料に含まれます。"),
-     ("calendar-check", "小さく始めて、続けるかを決められる", "初期費用はなく、社員の相談の費用は使った分だけです。最初の3か月はいつでも解約できます。")]),
+     ("calendar-check", "小さく始めて、続けるかを決められる", "初期費用はなく、社員の相談の費用は使った分だけです。解約料はなく、1か月前のご連絡でいつでも解約できます。")]),
    faq=["専属", "効果", "守秘", "不在", "産業医"]),
  "jinji.html": dict(
    title="人事・総務の方へ｜社員の相談を一人で抱えない。社外の相談窓口と、人事の相談相手",
@@ -598,7 +598,7 @@ def aud_page(file, head_html, forms):
     hero = f'''<section class="hero"><div class="wrap">
 <div><p class="for">{I(a["icon"],30)}<span>{a["for_"]}</span></p><h1>{a["h1"]}</h1><p class="lead">{a["lead"]}</p>
 <div class="ctarow"><a class="btn" href="{form}">{main_label}</a>{cta2}</div>
-<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜最初の3か月はいつでも解約できます</p></div>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし。いつでも解約できます</p></div>
 <div class="person"><img src="takemura.jpg" alt="担当の竹村正太の写真" width="420" height="462">
 <div class="bubble">はじめまして、竹村です。<br>どうぞよろしくお願いします！</div>
 <div class="namecard"><small>担当</small><b>竹村 正太</b><small>国家資格キャリアコンサルタント</small></div></div>
@@ -624,7 +624,7 @@ def nayami_page2(n, head_html, form):
     hero = f'''<section class="hero"><div class="wrap one">
 <p class="tag">{tag}｜{n["nav"]}</p><h1>{n["h1"]}</h1><p class="lead">{n["lead"]}</p>
 <div class="ctarow"><a class="btn" href="{form}">{CTA_TXT}</a><a class="btn ghost" href="{n["to"]}">{n["tolabel"]}の案内を見る</a></div>
-<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜最初の3か月はいつでも解約できます</p>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし。いつでも解約できます</p>
 </div></section>'''
     body = sec(f'<div class="cards">{cards}</div>', "", "service")
     return (head_html + header("", form) + "<main>" + hero + block_trust() + body + block_video() + block_diagram("alt")
@@ -691,8 +691,8 @@ def mihon_page(items, head_html, form):
 bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const c=b.dataset.c;ds.forEach(d=>{d.style.display=(c==='すべて'||d.dataset.cat===c)?'':'none'})}));
 document.querySelectorAll('.doc .tg').forEach(t=>t.addEventListener('click',()=>{const d=t.closest('.doc');d.classList.toggle('open');t.textContent=d.classList.contains('open')?'閉じる −':'全文を読む ＋'}));}</script>'''
     head_html = head_html.replace("</head>", f"<style>{MIHON_EXTRA_CSS}</style></head>")
-    return (head_html + header("mihon.html", form) + "<main>" + hero + steps + docs + made + safe
-            + block_price(form, "", "") + block_final(form, h="御社の文書も、<br>一緒に作ってみませんか", p="30分の説明の中で、御社で作りたいものを伺います。その場で、AIで下書きを作ってお見せすることもできます。") + "</main>" + js + footer(form))
+    return (head_html + header("mihon.html", form) + "<main>" + hero + sec('<h2>AIで作ったものを、<span class="mk">全部お見せします</span></h2>' + gallery(["chirashi","annaibun","yoyaku","tsuki","houkoku","slide"]), "", "gal") + steps + docs + made + safe
+            + block_price(form, "", "") + block_final(form, h="御社の文書も、<br>一緒に作ってみませんか", p="30分の説明の中で、御社で作りたいものを伺います。その場で、AIで下書きを作ってお見せすることもできます。") + "</main>" + js + LIGHTBOX + footer(form))
 
 # ---------------------------------------------------------------- 社会保険労務士の方へ
 def sharoushi_page(head_html, form):
@@ -729,8 +729,8 @@ def sharoushi_page(head_html, form):
 <li><span class="who">顧問先の人事・総務の方</span><b>社員に案内チラシを配る</b><span>社員の方が自分で予約し、相談が始まります。</span></li>
 </ol>''', "", "flow")
     price = sec(head2("料金（顧問先のご負担）", "料金は、この2つだけです") + '''<div class="tb" style="margin-top:22px"><table>
-<tr><th>月額基本料</th><td>15,000円（税別。先着3社の価格。窓口担当の方の相談 月2回を含む）</td></tr><tr><th>社員の相談</th><td>1回30分 5,000円（税別）。使った分だけ</td></tr>
-<tr><th>契約</th><td>12か月の自動更新。最初の3か月はいつでも解約できます</td></tr>
+<tr><th>月額基本料</th><td>15,000円（税別。窓口担当の方の相談 月2回を含む）</td></tr><tr><th>社員の相談</th><td>1回30分 5,000円（税別）。使った分だけ</td></tr>
+<tr><th>契約</th><td>12か月の自動更新。解約料はなく、1か月前までのご連絡でいつでも解約できます</td></tr>
 <tr><th>ご紹介の場合</th><td>ご紹介いただいた顧問先は、基本料が1か月分無料になります。先生との紹介料のやりとりはありません</td></tr></table></div>''', "alt")
     return (head_html + header("sharoushi.html", form) + "<main>" + hero + block_trust() + worry + bunten + merit + flow + price
             + block_me("", full=False) + block_final(form, h="まずは15分、<br>話を聞いてみませんか", p="顧問先の様子や、先生のお考えを伺います。提携のかたちも、ご相談しながら決めます。", btn="まずは話を聞いてみる（15分・無料）") + "</main>" + footer(form))
@@ -783,7 +783,7 @@ NX = {
  "coaching-kaisha-futan.html": dict(
    stats=[],
    today=[("会社にとっての利点を、一言で言う", "「社員が前向きに働き続けられる」「採用で打ち出せる」など、会社の得になる点から話します。"),
-          ("試しやすさを伝える", "初期費用がなく、相談の費用は使った分だけ、最初の3か月はいつでも解約できることを伝えます。"),
+          ("試しやすさを伝える", "初期費用がなく、相談の費用は使った分だけ、解約料がなく、いつでもやめられることを伝えます。"),
           ("1枚の資料を見せる", "上司や人事に渡せる1枚を用意しています。口で説明するより、そのまま見せる方が伝わります。")],
    faq=[("自分が頼んだことは、会社に分かりますか。", "担当者から会社に案内する場合、あなたのお名前は一切伝えません。少人数の職場では推測されることがあるため、伝え方はあなたと相談して決めます。")]),
  "kaigo-fukushi.html": dict(
@@ -836,7 +836,7 @@ def nayami_page3(n, head_html, form):
     hero = f'''<section class="hero"><div class="wrap one">
 <p class="tag">{tag}｜{n["nav"]}</p><h1>{n["h1"]}</h1><p class="lead">{n["lead"]}</p>
 <div class="ctarow"><a class="btn" href="{form}">{CTA_TXT}</a><a class="btn ghost" href="{n["to"]}">{n["tolabel"]}の案内を見る</a></div>
-<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜最初の3か月はいつでも解約できます</p>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし。いつでも解約できます</p>
 </div></section>'''
     stats = ""
     if x.get("stats"):
@@ -856,3 +856,353 @@ def nayami_page3(n, head_html, form):
     return (head_html + header("", form) + "<main>" + hero + block_trust() + stats + body + today + block_video() + block_diagram("alt")
             + block_flow("") + block_promises("alt") + block_price(form, "", "") + faq
             + block_me("", full=False) + block_roles("", "alt") + block_final(form, second=("3分診断を試す", "shindan.html")) + "</main>" + footer(form))
+
+# ======================================================================
+# 2026-12-03 改訂：サービスが先・人は後／問いかけ→答え／竹村のひとこと／成果物をその場で見せる
+# ======================================================================
+CSS += """
+/* 問いかけ */
+.ask{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:18px 18px 18px 4px;padding:10px 18px;font-weight:700;font-size:16px;margin:0 0 16px;box-shadow:0 6px 16px rgba(20,40,60,.06)}
+.ask .ln{color:var(--main);flex:none}
+.alt .ask{border-color:transparent}
+/* 竹村のひとこと */
+.hito{display:flex;align-items:flex-end;gap:14px;max-width:760px;margin:0 auto;padding:36px 24px}
+.hito img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid #fff;box-shadow:0 6px 16px rgba(20,40,60,.15)}
+.hito .b{background:var(--main-soft);border-radius:18px 18px 18px 4px;padding:14px 20px;font-size:16px;line-height:1.75;position:relative}
+.hito .b small{display:block;font-size:12px;color:var(--main);font-weight:700;margin-bottom:2px}
+/* 最初の画面の絵（サービスの見本を重ねる） */
+.collage{position:relative;height:440px}
+.collage .c1{position:absolute;left:4%;top:10px;width:58%;border-radius:8px;box-shadow:0 20px 44px rgba(20,40,60,.18);transform:rotate(-3deg);background:#fff}
+.collage .c2{position:absolute;right:0;top:40px;width:56%;background:#fff;border-radius:16px;box-shadow:0 20px 44px rgba(20,40,60,.16);padding:16px 16px 12px;font-size:13.5px;line-height:1.6}
+.collage .c2 .r{display:flex;gap:8px;margin-bottom:10px}.collage .c2 .av{width:28px;height:28px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;font-weight:900;font-size:12px}
+.collage .c2 .bb{background:#f4f7f8;border-radius:10px;padding:8px 10px}.collage .c2 .me .bb{background:var(--main-soft)}
+.collage .c2 small{display:block;color:var(--sub);font-size:11px;font-weight:700}
+.collage .c3{position:absolute;right:8%;bottom:0;width:50%;background:#fff;border-radius:16px;box-shadow:0 20px 44px rgba(20,40,60,.16);padding:16px 18px}
+.collage .c3 b{font-family:var(--fh);font-size:15px}.collage .c3 .n{display:flex;gap:10px;margin-top:8px}
+.collage .c3 .n span{flex:1;background:#f4f7f8;border-radius:10px;padding:8px;font-size:11px;color:var(--sub);line-height:1.4}
+.collage .c3 .n span b{display:block;font-size:22px;color:var(--main)}
+.collage .lab{position:absolute;font-size:12px;font-weight:700;color:var(--main);background:#fff;border-radius:999px;padding:3px 10px;box-shadow:0 4px 12px rgba(20,40,60,.12)}
+/* 成果物のギャラリー */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
+.gal.g2{grid-template-columns:repeat(2,1fr)}
+.gi{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(20,40,60,.10);display:flex;flex-direction:column;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:zoom-in}
+.gi .ph{aspect-ratio:4/3;overflow:hidden;background:#eef2f4;display:flex;align-items:flex-start;justify-content:center}
+.gi .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.gi .tx{padding:14px 16px}
+.gi .tx b{display:block;font-family:var(--fh);font-size:16px;line-height:1.5}
+.gi .tx span{font-size:14px;color:var(--sub);line-height:1.6;display:block;margin-top:2px}
+.gi .tg{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;margin-bottom:6px;background:var(--main-soft);color:var(--main)}
+.gi .tg.ai{background:#fff1d6;color:#8a5a00}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+dialog.lb::backdrop{background:rgba(10,20,30,.75)}
+dialog.lb img{display:block;max-width:100%;max-height:84vh;border-radius:10px}
+dialog.lb p{color:#fff;margin:10px 0 0;font-weight:700}
+dialog.lb button{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
+/* 声が届く流れ */
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:34px}
+.voice .gal{grid-template-columns:1fr;display:grid;margin:0}.voice .gi{max-width:420px}
+/* 個人だから */
+.solo .card h3{font-size:18px}
+.learn{display:flex;gap:16px;align-items:center;background:#fffbea;border:1px solid #f3e3a2;border-radius:16px;padding:18px 20px;margin-top:24px}
+.learn .ln{color:#8a5a00;flex:none}
+.learn b{display:block;font-family:var(--fh);font-size:18px}
+@media (max-width:860px){
+ .collage{height:360px;margin-top:6px}
+ .collage .c2{font-size:12px;width:64%!important}
+ .gal,.gal.g2,.voice{grid-template-columns:1fr}
+ .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-left:-20px;margin-right:-20px;padding:0 20px 10px}
+ .gal>*{flex:0 0 78%;scroll-snap-align:start}
+ .hito{padding:28px 20px}.hito img{width:52px;height:52px}
+}
+"""
+
+def ask(q, icon="message-question"):
+    return f'<p class="ask">{I(icon,20)}{q}</p>'
+
+def qsec(q, h2, lead, inner, cls="", id_=""):
+    return sec(ask(q) + f'<h2>{h2}</h2>' + (f'<p class="lead">{lead}</p>' if lead else "") + inner, cls, id_)
+
+def hitokoto(text, cls=""):
+    return f'<div class="{cls}"><div class="hito"><img src="hub.jpg" alt="竹村正太" width="64" height="64"><div class="b"><small>担当 竹村より</small>{text}</div></div></div>'
+
+GAL = {
+ "chirashi": ("g_chirashi.jpg", "社員向けの案内チラシ", "会社名と予約用のQRコードを入れて、そのまま配れます。", "基本料に含む"),
+ "annaibun": ("g_annaibun.jpg", "社内チャットに貼る案内文", "全社へのお知らせ文。チャットやメールにそのまま貼れます。", "基本料に含む"),
+ "yoyaku": ("g_yoyaku.jpg", "社員専用の予約ページ", "社員が自分で日時を選びます。会社を通しません。", "基本料に含む"),
+ "tsuki": ("g_tsuki.jpg", "月に1度のご報告", "相談の件数と、社員が「会社に届けたい」と承認した声。", "基本料に含む"),
+ "houkoku": ("g_houkoku.jpg", "上司に出す報告書", "窓口担当の方との面談の録音から、AIで下書きします（ご希望の場合）。", "AIの活用"),
+ "slide": ("g_slide.jpg", "研修のスライド", "管理職向けミニ研修「部下の話の聴き方」の1枚。", "AIの活用"),
+ "video": ("shokai.jpg", "説明の動画", "このサービスの紹介動画。ナレーションは担当者本人の声です。", "AIの活用"),
+}
+def gallery(keys, cls="", note=True):
+    items = ""
+    for k in keys:
+        img, t, d, tg = GAL[k]
+        items += (f'<button class="gi" type="button" data-full="{img}" data-cap="{t}"><span class="ph"><img src="{img}" alt="{t}の見本" loading="lazy"></span>'
+                  f'<span class="tx"><span class="tg{" ai" if tg == "AIの活用" else ""}">{tg}</span><b>{t}</b><span>{d}</span></span></button>')
+    n = '<p class="small" style="margin-top:10px">架空の会社「みどり台フーズ株式会社」で作った見本です。押すと大きく表示します。</p>' if note else ""
+    return f'<div class="gal {cls}">{items}</div>{n}'
+
+LIGHTBOX = '''<dialog class="lb" id="lb"><button type="button" aria-label="閉じる" onclick="this.closest('dialog').close()">×</button><img alt=""><p></p></dialog>
+<script>{const d=document.getElementById('lb');document.querySelectorAll('.gi').forEach(b=>b.addEventListener('click',()=>{d.querySelector('img').src=b.dataset.full;d.querySelector('img').alt=b.dataset.cap;d.querySelector('p').textContent=b.dataset.cap;d.showModal()}));d.addEventListener('click',e=>{if(e.target===d)d.close()});}</script>'''
+
+def hero2(for_, icon, h1, lead, form, reasons=None, cta2=None, visual=None):
+    rs = "".join(f'<li><span class="ico">{I(ic,22)}</span>{t}</li>' for ic, t in (reasons or []))
+    c2 = f'<a class="btn ghost" href="{cta2[1]}">{cta2[0]}</a>' if cta2 else f'<a class="btn ghost" href="#video">{I("player-play",18)}1分の動画で見る</a>'
+    vis = visual if visual is not None else COLLAGE
+    return f'''<section class="hero"><div class="wrap">
+<div><p class="for">{I(icon,30)}<span>{for_}</span></p><h1>{h1}</h1><p class="lead">{lead}</p>
+{f'<ul class="reasons">{rs}</ul>' if rs else ''}
+<div class="ctarow"><a class="btn" href="{form}">{CTA_TXT}</a>{c2}</div>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし</p></div>
+{vis}</div></section>'''
+
+COLLAGE = f'''<div class="collage" aria-hidden="true">
+<img class="c1" src="g_chirashi.jpg" alt="">
+<div class="c2"><div class="r"><span class="av" style="background:#8a96a3">人</span><div class="bb"><small>人事の方</small>部下から異動の相談を受けました。どう返せばいいでしょう…</div></div>
+<div class="r me"><span class="av" style="background:var(--main)">竹</span><div class="bb"><small>担当 竹村</small>まず、本人が何に困っているかを一緒に整理しましょう。</div></div></div>
+<div class="c3"><b>4月のご報告</b><div class="n"><span><b>4件</b>社員の相談</span><span><b>1件</b>会社に届ける声</span></div></div>
+<span class="lab" style="left:2%;top:0">社員に配るチラシ</span><span class="lab" style="right:2%;top:14px">人事の方のチャット相談</span>
+</div>'''
+
+def final2(form, h="まずは30分、<br>話を聞いてみませんか", p="御社の状況を伺い、合うかどうかを一緒に考えます。合わなければ、正直にそうお伝えします。", btn=CTA_TXT):
+    return sec(f'''<div class="final"><div><h2>{h}</h2><p>{p}</p>{calm(("売り込みはしません","オンラインで30分","お返事は翌営業日までに"))}</div>
+<div class="btns"><a class="btn" href="{form}">{btn}</a></div></div>''', "", "contact")
+
+def flow2(cls="alt", show_gal=True):
+    return qsec("でも、導入って手間がかかりませんか？", "人事の方が、<span class=\"mk\">社員にチラシを配るだけ</span>です",
+        "説明会も、社内の仕組みづくりも要りません。配るものは、こちらで御社用に作ります。",
+        f'''<ol class="steps" style="max-width:780px">
+<li><span class="who">御社と担当者（竹村）</span><b>30分の説明のあと、契約</b><span>申込フォームと電子契約で、書類のやりとりはありません。</span></li>
+<li><span class="who">担当者（竹村）</span><b>チラシ・案内文・予約ページを用意</b><span>会社名と予約用のQRコードを入れて、御社用に作ります。</span></li>
+<li><span class="who">人事・総務の方</span><b>社員の皆さんに配る</b><span>印刷しても、社内のチャットやメールで送っても構いません。</span></li>
+<li><span class="who">社員の方</span><b>自分で予約して、オンラインで30分</b><span>会社を通さないので、誰が相談したかは会社に分かりません。</span></li></ol>'''
+        + (('<h3 style="margin-top:36px">御社用に用意するもの（基本料に含みます）</h3>' + gallery(["chirashi", "annaibun", "yoyaku"])) if show_gal else ""), cls, "flow")
+
+def promises2(cls="", with_voice=True):
+    cards = f'''<div class="promises">
+<div class="card promise"><div class="ico">{I("lock",28)}</div><h3>話の内容は伝えない</h3><p>誰が何を話したかは、会社に伝えません。</p></div>
+<div class="card promise"><div class="ico">{I("microphone-off",28)}</div><h3>録音・録画をしない</h3><p>社員との相談の記録は、担当者の手書きのメモだけです。</p></div>
+<div class="card promise"><div class="ico">{I("mail-forward",28)}</div><h3>望んだ声だけ届ける</h3><p>本人が承認した言葉だけを、名前を出さずに届けます。</p></div>
+<div class="card promise"><div class="ico">{I("scale",28)}</div><h3>どちらの味方もしない</h3><p>転職の相談も受けます。引き止めも、勧めもしません。</p></div></div>'''
+    voice = f'''<div class="voice"><div><h3>社員の声が、会社に届くまで</h3>
+<ol class="steps"><li><b>相談の最後の5分で確かめる</b><span>会社に伝えたいことがあるかを、本人に聞きます。</span></li>
+<li><b>名前の出ない言葉に整え、本人が承認</b><span>誰の声か分からない表現にして、一緒に読みます。</span></li>
+<li><b>月に1度のご報告で、会社へ</b><span>相談の件数と一緒にお届けします。</span></li>
+<li><b>会社の返事を、本人に返す</b><span>「言っても変わらない」で終わらせません。</span></li></ol></div>
+{gallery(["tsuki"], "g1", note=False)}</div>''' if with_voice else ""
+    return qsec("社員が話したこと、会社に筒抜けになりませんか？", "なりません。<span class=\"mk\">4つの約束</span>を契約書に書きます", "",
+        cards + voice + '''<details class="limits"><summary>この窓口で扱わないこと</summary>
+<p>会社が設けるハラスメントの相談窓口の代わりにはなりません。ハラスメントに関わる相談は、会社の正式な窓口と社外の公的な相談先をご案内します。</p>
+<p>医療機関ではありません。体調や心の不調が続くときは、産業医や医療機関につなぎます。命や安全に関わる差し迫った状況では、本人を守るために必要な相手へ連絡することがあります。</p></details>''', cls, "promise")
+
+def ai2(cls="alt", full=True):
+    ways = f'''<div class="aiways">
+<div class="card aiway"><div class="ico">{I("device-desktop",28)}</div><h3>画面を見ながら、一緒に作る</h3><p>案内文、求人票、研修の資料、上司への報告書。質問に答えるだけで下書きができます。</p></div>
+<div class="card aiway"><div class="ico">{I("school",28)}</div><h3>ついでに、AIの使い方も覚える</h3><p>作りながら、使い方をお伝えします。御社用の「指示書」もお渡しするので、次からはご自身で。</p></div>
+<div class="card aiway"><div class="ico">{I("presentation",28)}</div><h3>スライド・動画・Webページも</h3><p>研修のスライド、社内向けの説明動画、採用ページなどの制作もできます（別途お見積もり）。</p></div></div>'''
+    learn = f'<div class="learn">{I("sparkles",30)}<div><b>相談のついでに、AIも学べます</b><span class="small">月2回の面談の時間を、AIの練習に使っても構いません。「何から始めればいいか分からない」ところから一緒に。</span></div></div>'
+    g = ('<h3 style="margin-top:40px">AIで作ったもの</h3>' + gallery(["houkoku", "slide", "video"]) + '<p style="margin-top:6px"><a class="textlink" href="mihon.html">ほかの見本（8つ）も見る →</a></p>') if full else ""
+    return qsec("AIって、うちの会社には難しくないですか？", "AIが苦手でも大丈夫。<br><span class=\"mk\">一緒に作りながら</span>覚えられます", "", ways + learn + g, cls, "ai")
+
+def solo(cls=""):
+    return qsec("個人に頼んで、大丈夫ですか？", "個人だから、<span class=\"mk\">御社に合わせて動けます</span>", "", f'''<div class="cards solo">
+<div class="card"><div class="ico">{I("adjustments",28)}</div><h3>御社に合わせて、形を変えられる</h3><p>報告の形、相談の時間帯、研修への組み込み方。決まった型に当てはめず、月2回の面談で一緒に決めます。</p></div>
+<div class="card"><div class="ico">{I("user-heart",28)}</div><h3>人事部に「外部のコーチ」を置く</h3><p>窓口担当の方とは、毎月コーチングのように関わります。施策の壁打ちから、ご自身の悩みまで。</p></div>
+<div class="card"><div class="ico">{I("building-store",28)}</div><h3>小さな会社の「外注先」に</h3><p>人事の専任がいない会社、立ち上げ期の会社こそ使いやすい作りです。月15,000円から始められます。</p></div></div>''', cls, "solo")
+
+CAREER2 = [("building-community", "ハローワークで4年間、職業相談", "年1,000件以上。年齢や事情の違う一人ひとりの相談を受けてきました。", "→ 社員それぞれの事情に合わせて聴けます"),
+           ("target-arrow", "ビジネスコーチング", "大人の学び直し、個人事業の相談、目標づくりを支えています。", "→ 管理職や窓口担当の方のコーチングに"),
+           ("ball-basketball", "バスケットボールの指導 10年以上", "小学生を中心に、一人ひとりのやる気に合わせて指導しています。", "→ 若手の育て方、部下への声かけの相談に"),
+           ("school", "オンラインのフリースクール", "不登校の子どもと家族の相談、運営の相談を受けています。", "→ 言葉にしにくい悩みを、急がず聴けます"),
+           ("world", "JICAボランティア（南アフリカ・2年）", "現地の農業省で、農村の発展に取り組みました。", "→ 外国籍の社員の相談にも"),
+           ("sparkles", "AIでの制作", "このサイト、紹介動画、診断の道具もAIで作りました。", "→ 人事の方の資料づくりと、AIの使い方の伝授に")]
+CSS += """
+.career2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.career2 li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:28px 1fr;gap:10px}
+.career2 .ln{color:var(--main);margin-top:3px}
+.career2 b{display:block;font-size:15.5px}.career2 span{font-size:14px;color:var(--sub);display:block;line-height:1.65}
+.career2 em{font-style:normal;font-size:14px;font-weight:700;color:var(--main);display:block;margin-top:4px}
+@media (max-width:860px){.career2{grid-template-columns:1fr}}
+"""
+def me2(cls="", full=True):
+    car = "".join(f'<li>{I(i,20)}<div><b>{t}</b><span>{d}</span><em>{c}</em></div></li>' for i, t, d, c in CAREER2)
+    pics = (f'<div class="mepics"><figure><img src="hanasu.jpg" alt="オンラインで話を聴いている竹村正太" width="234" height="318"><figcaption>オンラインで話を聴いているときの様子</figcaption></figure>'
+            f'<figure class="v">{vid("aisatsu.mp4", "竹村正太のごあいさつ")}<figcaption>ごあいさつの動画（43秒・字幕あり）</figcaption></figure></div>') if full else ""
+    return sec(f'''<div class="me"><img src="takemura.jpg" alt="担当の竹村正太の写真" width="300" height="330">
+<div><p class="eyebrow">担当者</p><h3 class="nm">竹村 正太<span class="kana">たけむら しょうた</span></h3><p class="role2">国家資格キャリアコンサルタント</p>
+<p>相談する人の話を、<b>否定せずに最後まで聴く</b>ことを大切にしています。ご相談は、すべて私が直接お受けします。</p>
+<ul class="career2" style="padding:0">{car}</ul>{pics}</div></div>''', cls, "me")
+
+def price2(form, cls="alt", detail=PRICE_DETAIL):
+    return qsec("結局、いくらかかりますか？", "料金は、この2つだけです", "金額は税別です。初期費用はかかりません。",
+f'''<div class="price">
+<div class="pbox main"><p class="k">月額基本料（従業員100名まで一律）</p><p class="v">15,000<small>円</small></p>
+<ul><li>窓口担当の方の相談：チャットはいつでも、面談は月2回（各30分）</li><li>案内チラシ・案内文・予約ページ（御社用に作成）</li><li>月に1度のご報告：相談の件数と、社員が承認した声</li></ul></div>
+<div class="pbox"><p class="k">社員の相談　1回30分</p><p class="v">5,000<small>円</small></p>
+<ul><li>使った分だけ。社員一人あたり月2回まで</li><li>月の上限の件数を、会社で決められます</li></ul></div></div>
+<div class="terms"><span>{I("circle-check",18)}解約料なし。1か月前のご連絡で、いつでも解約できます</span><span>{I("file-certificate",18)}守秘の取り決めを契約書に明記</span></div>
+{detail}<div class="ctarow" style="margin-top:26px"><a class="btn" href="{form}">{CTA_TXT}</a><a class="textlink" href="mitsumori.html">{I("calculator",18)}御社の場合の費用を試算する</a></div>''', cls, "price")
+
+def worry2(items, title="こんなこと、ありませんか？", h2=None, cls="alt"):
+    cards = "".join(f'<div class="card"><div class="ico">{I(ic,28)}</div><h3>{h}</h3><p>{p}</p></div>' for ic, h, p in items)
+    return sec(ask(title, "help-circle") + (f'<h2>{h2}</h2>' if h2 else "") + f'<div class="cards">{cards}</div>', cls)
+
+def diagram2(cls=""):
+    return sec(f'''<h2>その悩み、<span class="mk">社外の専属キャリアコンサルタント</span>が引き受けます</h2>
+<div class="diagram">
+<div class="side"><p class="who">{I("users",18)}社員の方には</p><h3>社外で、安心して話せる場所</h3>
+<ul><li>{I("check",16)}<span>仕事や人間関係の悩み</span></li><li>{I("check",16)}<span>異動・昇進・転職など、これからのこと</span></li><li>{I("check",16)}<span>困りごとがなくても、目標づくりに</span></li></ul></div>
+<div class="hub"><img src="hub.jpg" alt="担当の竹村正太"><div><b>同じ一人が</b><small>両方の話を<br>聴きます</small></div></div>
+<div class="side"><p class="who">{I("briefcase",18)}人事・管理職の方には</p><h3>相談を受ける側の、相談先</h3>
+<ul><li>{I("check",16)}<span>部下への伝え方、面談の準備</span></li><li>{I("check",16)}<span>研修や社内の取り組みの壁打ち</span></li><li>{I("check",16)}<span>ご自身のキャリアや仕事の悩み</span></li></ul></div>
+</div>''', cls, "service")
+
+def _wrap(head_html, file, form, body, stick=("まずは話を聞いてみる", "オンライン<br>30分・無料")):
+    return head_html + header(file, form) + "<main>" + body + "</main>" + LIGHTBOX + footer(form, *stick)
+
+def top_page(head_html, form):
+    hero = hero2("社員の相談窓口を、<span class=\"nw\">社外に持ちたい会社の方へ</span>", "building",
+        "社員の本音を、<br><span class=\"nw\"><span class=\"mk\">辞める前に</span></span><span class=\"nw\">聞ける場所を。</span>",
+        "国家資格キャリアコンサルタントが御社の<b>専属</b>になり、<b>社員の相談</b>と、<b>相談を受ける人事・管理職の相談</b>の両方をお受けします。",
+        form, reasons=[("users", "社員だけでなく、相談を受ける人事・管理職も支える"), ("sparkles", "社内の資料づくりも、AIで一緒に。ついでにAIも学べる"), ("adjustments", "個人だから、御社に合わせて柔軟に動ける")])
+    worry = worry2([("door-exit", "辞めると聞いて、<br>初めて理由を知った", "言いにくいことほど、退職を決めるまで表に出てきません。"),
+                    ("user-question", "相談を受ける人が、<br>一人で抱えている", "人事や管理職自身には、相談する先がありません。"),
+                    ("message-off", "窓口はあるのに、<br>使われていない", "「誰かに知られるかも」と思うと、使いにくいものです。")])
+    body = (hero + block_trust() + worry
+            + hitokoto("「辞めます」と言われてから理由を聞いても、もう間に合わないことが多いんですよね。その前に、社外で話せる場所を置いてほしいんです。", "")
+            + diagram2("") + block_video() + flow2("alt") + promises2("") + ai2("alt")
+            + hitokoto("このサイトも紹介動画も、AIで作りました。一緒に作っていくうちに、自然と使い方も身につきますよ。", "")
+            + solo("") + me2("alt") + price2(form, "") + block_faq(None, "alt", all_=True) + final2(form))
+    return _wrap(head_html, "index.html", form, body)
+
+# ---- 立場別：相手に合わせて区画を選ぶ ----
+TALK = {
+ "keieisha.html": "社長に直接は言いにくいことって、どの会社にもあるものです。経営者ご自身の考えの整理にも、遠慮なく使ってください。",
+ "jinji.html": "人事の方こそ、相談する相手がいないことが多いんですよね。チャットで、思いついたときに気軽に送ってください。",
+ "saiyo.html": "入社してからの不安を話せる相手がいる、というのは、応募する人にとって大きな安心になります。",
+ "kanrishoku.html": "部下の相談を受ける側にも、話を聴いてもらう時間が必要です。面談の前の作戦会議に使ってください。",
+ "hataraku.html": "会社の人には言いにくいことを話せる場所があるだけで、気持ちが少し楽になることがあります。",
+ "chiisana-kaisha.html": "人事の専任がいない会社でも、社員の話を聴く場所は持てます。小さな会社ほど、一人の離職の影響は大きいですから。",
+}
+AUD["chiisana-kaisha.html"] = dict(
+   title="小さな会社・立ち上げ期の会社の方へ｜人事の専任がいなくても持てる、社外の相談窓口",
+   desc="社員10〜50名ほどの小さな会社、人事の専任がいない会社、立ち上げ期の会社の方へ。社員の相談窓口と人事まわりの相談相手を、月額15,000円から外注できます。",
+   for_="小さな会社・立ち上げ期の会社の方へ", icon="building-store",
+   h1="人事の専任がいなくても、<br><span class=\"nw\">社員の相談窓口を。</span>",
+   lead="社員の相談、人事まわりの資料づくり、経営者の壁打ち。人事の専任を置く前の会社が、まとめて外に頼める窓口です。",
+   worry=("", [("user-question", "人事の専任がいない", "社員の相談は、社長か総務の兼務者が受けています。"),
+               ("door-exit", "一人辞めると、影響が大きい", "少人数の会社では、一人の離職が仕事全体に響きます。"),
+               ("clock", "制度づくりまで手が回らない", "案内文や研修の資料を作る時間がありません。")]),
+   can=("小さな会社に<span class=\"mk\">ちょうどいい</span>理由", [
+     ("coin", "月15,000円から外注できる", "相談の費用は使った分だけ。人を一人雇うより、ずっと小さく始められます。"),
+     ("sparkles", "資料づくりも、AIで一緒に", "案内文、求人票、研修の資料を、画面を見ながら一緒に作ります。"),
+     ("adjustments", "会社の成長に合わせて形を変える", "人が増えたら研修に組み込む、など。月2回の面談で一緒に決めます。")]),
+   faq=["誰が相談したか", "もったいない", "専属", "AI"])
+
+VIS_EMP = '''<div class="collage" aria-hidden="true"><img class="c1" src="g_yoyaku.jpg" alt="" style="width:70%;left:0">
+<div class="c2" style="top:auto;bottom:30px;width:52%"><div class="r me"><span class="av" style="background:var(--main)">竹</span><div class="bb"><small>担当 竹村</small>話したことは、会社には伝えません。安心して話してくださいね。</div></div></div>
+<span class="lab" style="left:2%;top:0">社員が自分で予約</span></div>'''
+
+def aud_page(file, head_html, forms):
+    a = AUD[file]
+    main_label, main_key = a.get("main", (CTA_TXT, "setsumei"))
+    form = forms[main_key]
+    hero = hero2(a["for_"], a["icon"], a["h1"], a["lead"], form, cta2=a.get("cta2"), visual=VIS_EMP if file == "hataraku.html" else None)
+    if main_key == "suisen":
+        hero = hero.replace(f'<a class="btn" href="{form}">{CTA_TXT}</a>', f'<a class="btn" href="{form}">{main_label}</a>').replace(
+            '<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし</p>',
+            '<p class="pricenote">費用は会社の負担です。<b>あなたの負担はありません。</b></p>')
+    wt, wi = a["worry"]
+    ct, ci = a["can"]
+    cards = "".join(f'<div class="card"><div class="ico">{I(ic,28)}</div><h3>{h}</h3><p>{p}</p></div>' for ic, h, p in ci)
+    can = sec(f'<h2>{ct}</h2><div class="cards{" c2" if len(ci) == 4 else ""}">{cards}</div>', "", "service")
+    kumi = sec('<h2>会社の研修や制度に<span class="mk">組み込む</span></h2><p class="lead">節目ごとに面談を組み込むと、相談が「待っているだけ」になりません。</p>' + KUMIKOMI, "alt", "kumikomi")
+    talk = hitokoto(TALK.get(file, ""), "") if TALK.get(file) else ""
+    W = worry2(wi, h2=None)
+    if file == "keieisha.html":
+        body = W + talk + can + block_video() + flow2("alt") + promises2("") + solo("alt") + price2(forms["setsumei"], "") + block_faq(a["faq"], "alt")
+    elif file == "jinji.html":
+        body = W + talk + can + flow2("alt") + ai2("") + kumi + promises2("") + price2(forms["setsumei"], "alt") + block_faq(a["faq"], "")
+    elif file == "saiyo.html":
+        body = W + talk + can + kumi + flow2("", show_gal=True) + promises2("alt", with_voice=False) + price2(forms["setsumei"], "") + block_faq(a["faq"], "alt")
+    elif file == "kanrishoku.html":
+        body = (W + talk + can + promises2("alt", with_voice=False)
+                + sec(f'<h2>会社に、<span class="mk">提案してみませんか</span></h2><p class="lead">この窓口は、会社が契約して使う制度です。上司や人事に見せられる1枚を用意しています。</p><div class="ctarow"><a class="btn ghost" href="teian.html">上司に見せる1枚を開く</a></div>', "")
+                + block_faq(a["faq"], "alt"))
+    elif file == "hataraku.html":
+        topics = sec(f'''<h2>どんなことを<span class="mk">話せる</span>の？</h2><div class="cards">
+<div class="card"><div class="ico">{I("briefcase",28)}</div><h3>仕事のこと</h3><p>進め方、人間関係、上司との関わり方。</p></div>
+<div class="card"><div class="ico">{I("route",28)}</div><h3>これからのこと</h3><p>異動、昇進、転職。迷っていることの整理に。</p></div>
+<div class="card"><div class="ico">{I("target-arrow",28)}</div><h3>前向きな目標</h3><p>困りごとがなくても、コーチングとして使えます。</p></div></div>''', "")
+        body = W + talk + topics + can + promises2("alt", with_voice=True) + block_faq(a["faq"], "")
+    else:
+        body = W + talk + can + flow2("alt") + ai2("", full=False) + promises2("alt", with_voice=False) + solo("") + price2(forms["setsumei"], "alt") + block_faq(a["faq"], "")
+    stick = ("代わりに案内を頼む", "会社への<br>案内を依頼") if main_key == "suisen" else ("まずは話を聞いてみる", "オンライン<br>30分・無料")
+    return _wrap(head_html, file, form, hero + block_trust() + body + me2("alt" if "alt" not in body[-200:] else "", full=False)
+        + (final2(form, h="会社への案内を、<br>頼んでみませんか", p="会社名を教えていただければ、担当者から会社に案内します。あなたの名前は伝えません。", btn=main_label) if main_key == "suisen" else final2(form, btn=main_label)), stick)
+
+# ---- お悩み別・業種別：ページごとの「こう応えます」 ----
+ANSWER = {
+ "wakate-rishoku.html": [("calendar-event", "入社後の節目に、社外の面談", "入社1・3・6か月、1年の節目に30分ずつ。辞めたくなりやすい時期に話す機会をつくります。"),
+                         ("mail-forward", "本音を、名前を出さずに会社へ", "本人が承認した声だけを届けます。辞める前に、手を打てます。"),
+                         ("user-heart", "受け止める上司も支える", "若手の相談を受けた上司が、どう返すかを相談できます。")],
+ "kanrishoku-hihei.html": [("clipboard-text", "面談の前に30分の作戦会議", "聞くこと、伝えること、言わないことを整理します。"),
+                           ("messages", "迷ったら、チャットで", "部下の相談に迷ったときに、すぐ聞ける相手がいます。"),
+                           ("presentation", "管理職向けのミニ研修", "「部下の話の聴き方」などを30分で。資料はAIで一緒に作ります。")],
+ "keieisha-sodan.html": [("messages", "経営者の壁打ち相手に", "利害のない社外の相手に、決める前の迷いを話せます。"),
+                         ("mail-forward", "社員の声が、社長に届く", "社長に直接は言いにくい声を、名前を出さずに届けます。"),
+                         ("adjustments", "会社に合わせて形を決める", "何を報告してほしいか、どう使うかを一緒に決めます。")],
+ "sodan-kawaranai.html": [("mail-forward", "声が届いて、返事が戻る", "会社の返事を本人に返すところまでが、この窓口の仕事です。"),
+                          ("report-analytics", "月に1度のご報告", "件数と届いた声を毎月お届け。社内に知らせる材料になります。"),
+                          ("lock", "誰が話したか分からない", "会社を通さず予約。だから本音が出やすくなります。")],
+ "stress-check-junbi.html": [("messages", "ふだんの相談先として", "年1回の検査の間も、日々の気がかりを話せる場所になります。"),
+                             ("user-check", "不調の前に話せる", "仕事やキャリアの相談を、早めに受けます。不調が疑われるときは専門家につなぎます。"),
+                             ("file-text", "社員への案内づくり", "制度の案内文や社内向けの説明を、AIで一緒に作ります。")],
+ "coaching-kaisha-futan.html": [("coin", "自己負担なしでコーチング", "会社が契約すれば、あなたは費用を払わずに使えます。"),
+                                ("file-text", "提案の1枚を用意", "上司に渡せる資料を、そのまま使えます。"),
+                                ("send", "代わりに案内も", "あなたの名前を出さずに、担当者から会社へ案内できます。")],
+ "kaigo-fukushi.html": [("clock", "シフトの合間に30分", "オンラインなので、勤務の前後や休憩時間に話せます。"),
+                        ("user-heart", "受け止める人の相談先", "利用者を支える職員が、自分の気持ちを話せます。"),
+                        ("users", "リーダーの相談にも", "人間関係の調整に悩むリーダーを支えます。")],
+ "inshoku-shukuhaku.html": [("building-store", "店舗が複数でも同額", "従業員100名までは月15,000円で一律です。"),
+                            ("clock", "営業時間外にも話せる", "オンラインなので、店の外で、都合のよい時間に。"),
+                            ("user-heart", "店長の相談先に", "スタッフの相談を受ける店長を支えます。")],
+ "it-remote.html": [("device-laptop", "いつもの働き方のまま", "相談はすべてオンライン。リモートでもそのまま使えます。"),
+                    ("messages", "チームの外の相談相手", "上司やチームに言いにくいことを話せます。"),
+                    ("sparkles", "AIの活用もお手伝い", "社内の資料づくりを、AIで一緒に作れます。")],
+ "shien-kikan.html": [("clipboard-text", "ケースの振り返りに", "対応に迷ったケースを、落ち着いて振り返る時間に。"),
+                      ("user-heart", "支援者自身の相談先", "支える側が抱え込まないように。"),
+                      ("route", "職員のキャリアも", "これからの働き方を話す機会をつくります。")],
+}
+
+def nayami_page3(n, head_html, form):
+    x = NX.get(n["file"], {})
+    cards = "".join(f'<div class="card"><div class="ico">{I(NAYAMI_ICON[i % 3],28)}</div><h3>{h}</h3><p>{t}</p></div>' for i, (h, t) in enumerate(n["secs"]))
+    hero = f'''<section class="hero"><div class="wrap one">
+<p class="tag">{n.get("tag", "お悩みから探す")}｜{n["nav"]}</p><h1>{n["h1"]}</h1><p class="lead">{n["lead"]}</p>
+<div class="ctarow"><a class="btn" href="{form}">{CTA_TXT}</a><a class="btn ghost" href="#answer">この悩みへの答えを見る</a></div>
+<p class="pricenote">料金：<b>月額15,000円</b>＋社員の相談<b>1回30分5,000円</b>（税別）｜解約料なし</p></div></section>'''
+    stats = ""
+    if x.get("stats"):
+        tiles = "".join(f'<div class="stat"><b>{v}</b><p>{l}</p><cite>出典：{s}</cite></div>' for v, l, s in x["stats"])
+        stats = sec('<h2>調査から分かっていること</h2>' + f'<div class="stats">{tiles}</div>', "", "data")
+    why = sec(ask("なぜ、こうなるのでしょう？", "help-circle") + f'<div class="cards">{cards}</div>', "alt")
+    today = ""
+    if x.get("today"):
+        items = "".join(f'<li><b>{h}</b><span>{t}</span></li>' for h, t in x["today"])
+        today = sec('<h2>まずは、<span class="mk">自社でできる3つのこと</span></h2><p class="lead">この窓口を使うかどうかに関わらず、取り組めることです。</p>' + f'<ol class="todo" style="max-width:820px">{items}</ol>', "")
+    ans = ANSWER.get(n["file"], [])
+    acards = "".join(f'<div class="card"><div class="ico">{I(ic,28)}</div><h3>{h}</h3><p>{t}</p></div>' for ic, h, t in ans)
+    answer = qsec("それでも、社内だけでは難しいときは？", "社外の専属キャリアコンサルタントが、<br><span class=\"mk\">こう応えます</span>", "", f'<div class="cards">{acards}</div>', "alt", "answer")
+    faq = ""
+    if x.get("faq"):
+        faq = ('<section class="faq"><div class="wrap narrow"><h2>この悩みについての質問</h2><div style="margin-top:20px">'
+               + "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in x["faq"])
+               + '<p style="margin-top:14px"><a class="textlink" href="index.html#faq">ほかの質問を見る →</a></p></div></div></section>')
+    head_html = head_html.replace("</head>", f"<style>{NX_CSS}</style></head>")
+    body = (hero + block_trust() + stats + why + today + hitokoto("気になったら、まずは30分お話ししましょう。御社の状況に合わせて、使い方を一緒に考えます。", "")
+            + answer + flow2("", show_gal=False) + price2(form, "alt", "") + faq + me2("alt", full=False) + final2(form))
+    return _wrap(head_html, "", form, body)
+
+block_me = me2
